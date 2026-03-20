@@ -1,0 +1,776 @@
+
+
+/* ///////////////////////////*/
+/* ///////Media Queries///////*/
+/* ///////////////////////////*/	
+
+
+@media only screen and (max-width: 1250px) {
+	
+	/* COOKIE BAR */
+	  #cookie-law-info-bar {
+	  	padding:20px 20px 30px 20px !important;
+	  }
+	
+
+
+/* # Global Layout
+--------------------------------------------- */
+	
+	.site-header>.wrap,
+	.widget-zone-top,
+	.site-inner {
+		padding:0 20px;
+	}
+	
+	.site-footer .wrap {
+    	padding: 30px 20px 20px 20px !important;
+	}
+	
+	
+	.entry-content p,
+	.image-interne,
+	.entry-content h2, .entry-content h3,
+	.entry-content .h2-first {
+	    padding-left: 150px ;
+	    padding-right: 150px ;
+	}
+	
+	
+	.widget-zone-picto {
+	    width: 130px;
+	    top: 45vw;
+	    right: -10px;
+	}
+	
+	.scrolled-nav .widget-zone-picto {
+	    top: 33vw;
+	}
+	
+	.home .entry-content h2 {
+	    padding: 25px 150px 0 150px;
+	}
+	
+	.apres-bando {
+	    margin-top: 480px;
+	}
+	
+	
+	
+	.wp-block-image.marques-logo,
+	.wp-block-image.marques-logo figure {
+		height: auto;
+	    width: auto;
+	}
+	.wp-block-image.marques-logo {
+	    margin: 30px 10px;
+	}
+	.wp-block-image.marques-logo img {
+	    height: 40px;
+	    width: auto;
+	}
+	
+	
+	
+	div.wpcr3_review blockquote.wpcr3_content p {
+		padding:0 ;
+	}
+	
+	div.wpcr3_review {
+	    padding: 17px 10px ;
+	    height: 300px ;
+	}
+	
+	.wpcr3_respond_3 {
+	    top: 330px ;
+	}
+}
+
+
+@media only screen and (max-width: 900px) {	
+	
+/* # LOGO
+--------------------------------------------- */
+
+	.header-image .site-title > a,
+	.header-image .scrolled-nav .site-title > a {
+	    background: url(../images/logo-maison-francois-mobile-new.png) no-repeat !important;
+	    background-position: center left ;
+    	background-size: contain !important;
+	    height: 56px !important; 		/* LOGOTYPE hauteur */
+	    width:176px !important;
+	}
+	
+/* # Header Global Layout
+--------------------------------------------- */
+
+	/* position - dimensions */
+	.site-header,
+	.site-header.scrolled-nav { 
+	    position: fixed;
+	    height: 56px;
+	}
+	
+
+	
+	/* margin - padding */
+	.site-header>.wrap {
+		padding:0px;
+	}
+	
+	.title-area,
+	.header-image .scrolled-nav .title-area, 
+	.header-image .scrolled-nav .site-title, 
+	h1 {
+		margin:0 !important;
+	}
+	
+
+	/* Top bar */
+	.widget-zone-top { 
+		display:none;
+	}
+	
+	.widget-zone-slider {
+		top: 56px;
+	}
+	
+	.scrolled-nav .widget-zone-header .widget_media_image {
+	    top: 20px ;
+	    right: 80px ;
+	}    
+	
+	.scrolled-nav .widget-zone-header img {
+	    width: 130px ;
+	}
+	
+	.widget-zone-picto {
+	    width: 100px ;
+	    top: 30vw ;
+	    right: -10px ;
+	}
+	
+	/* slider / image à la une */
+
+	.widget-zone-slider .flexslider, 
+	.widget-zone-slider .slide-image {
+		height:300px; /* hauteur fixe du slider */
+	}
+	
+	.widget-zone-slider .flexslider {
+		width: 100vw; /* fixer la largeur */
+	}
+	
+	.widget-zone-slider .slide-image {
+		width: 110vw; /* agrandir l'image en largeur */
+	}
+	
+
+	.neyret-image-une img {
+		min-height:300px;
+	    width: 100vw;
+	    overflow: hidden;
+	}
+
+	/* zone contact */
+	.widget-zone-contact{
+		height:200px; /* hauteur de la zone */
+	}
+	
+	.widget-zone-contact section {
+		padding-top: 20px; 
+	}
+	
+	.widget-zone-contact h3 {
+		margin:0; /* enlever marge titre */
+	}
+	
+	.bouton-contact-menu,
+	.bouton-contact-menu.mobile,
+	.scrolled-nav .bouton-contact-menu.mobile {
+		margin:10px; /* marge des pictos */
+	}
+	.bouton-contact-menu img {
+		width:76px; /* taille picto */
+	}
+	
+	/* Home */
+	section#custom_html-3 {
+	    text-align: center;
+	}
+
+
+}
+
+
+
+/* ///////////////////////////*/
+/* ///////TYPO-COULEUR///////*/
+/* ///////////////////////////*/	
+
+
+@media only screen and (max-width: 900px) {
+	
+	
+	/* COOKIE BAR */
+	  #cookie-law-info-bar {
+	  	font-size: 8pt !important;
+	  }
+	  
+	/* OMBRES */
+	.widget-zone-top, /* top bar */
+	.flexslider {
+		-moz-box-shadow: 0px 1px 3px 0px #c0c0c0;
+		-webkit-box-shadow: 0px 1px 3px 0px #c0c0c0;
+		-o-box-shadow: 0px 1px 3px 0px #c0c0c0;
+		box-shadow: 0px 1px 3px 0px #c0c0c0;
+	}
+
+	
+	header {
+		-moz-box-shadow: inset 0px -1px 3px 0px #c0c0c0;
+		-webkit-box-shadow: inset 0px -1px 3px 0px #c0c0c0;
+		-o-box-shadow: inset 0px -1px 3px 0px #c0c0c0;
+		box-shadow: inset 0px -1px 3px 0px #c0c0c0;
+	}
+	  
+}
+
+
+
+/* # Responsive menu IPHONE 
+---------------------------------------------------------------------------------------------------- */
+/* ### maximum 860 = ipad et iphone */
+@media only screen and (max-width: 900px) {
+		
+		
+/* # Général
+---------------------------------------------------------------------------------------------------- */
+
+	/* a cacher / a afficher */
+	.responsive .menu-open, 
+	.widget-zone-contact  {display: block !important;}
+	
+	.widget-zone-contact .bouton-contact-blanc,
+	.contact-menu-mobile h3,
+	.contact-menu-mobile .bouton-contact-bleu {display: block; visibility: visible; opacity: 1;}
+	
+	.nav-primary.menu-open .sub-menu {display: block !important; visibility: visible; opacity: 1;}
+	
+	.responsive .responsive-menu .genesis-skip-link .skip-link-hidden {display: none; visibility: hidden;}
+	
+	.responsive .nav-primary, 
+	.nav-secondary,
+	#text-2,
+	.widget-zone-contact span,
+	.widget-zone-contact .bouton-contact-bleu,
+	.widget-zone-top .bouton-contact-blanc,
+	.contact-menu-mobile span { display: none; }
+	
+	.widget-zone-picto.widget-area.menu-open-hide,
+	.widget-zone-header.widget-area.menu-open-hide,
+	.logo-artisan.menu-open-hide { display: none !important; }
+
+
+	/* navigation complète ouverte */
+	.responsive .nav-primary  {
+		position: absolute;
+		margin-top:0;
+		top: 56px; /* demarrage de la liste */
+		left: 0;
+		width: 100%;
+		height: calc(100vh - 56px);
+		z-index: 999;
+		text-align:center;
+	}
+		
+	.responsive .menu-primary {
+		width:100%;
+		left:0;
+		margin-top: 20px;
+	}
+	
+	.home .widget-zone-header .widget_media_image {
+	    top: 20px;
+	    right: 80px;
+	}
+	
+	.widget-zone-header .widget_media_image {
+	    top: 250px;
+	    right: 80px;
+	}
+	
+	
+	
+
+	
+
+/* # Responsive MENU ITEM
+---------------------------------------------------------------------------------------------------- */
+
+	/* alignement vertical centré */
+	.responsive-menu  .menu-item,
+	.menu-primary li .sub-menu,
+	.menu-primary>li:last-child {
+		position:initial;
+		display: block ;
+		margin-right:auto;
+		margin-left:auto;
+		width:90%;
+		border-radius: 2px;
+		height:100%;
+	}
+	
+	
+	.responsive-menu  .menu-item {
+		padding:0;
+		margin-bottom:15px;
+	}
+	
+	#menu-item-1083 {
+		padding:0;
+	}
+	
+	.menu-primary li .sub-menu {
+		margin: 0 0;
+		padding:0;
+		width:100%;
+	}
+	
+	.responsive-menu .sub-menu .menu-item {
+		margin: 0 0;
+		padding:8px 0;
+		width:100%;
+		height:45px;
+		line-height:32px;
+	}
+	
+	.responsive-menu .sub-menu br { display: none; } /* supprimer <br> */
+	
+	/* injecter les contacts */
+	.contact-menu-mobile,
+	.scrolled-nav .widget-zone-top {
+		display:block;
+		position: fixed;
+    	top: 425px;
+		z-index:1000;
+	}
+
+	
+	.widget-zone-top {
+		text-align:center;
+	}
+	
+	..widget-zone-top .textwidget {
+		top: 530px;
+	}
+	
+	.contact-menu-mobile h3 {
+		margin:0;
+	}
+	
+	.contact-menu-mobile .bouton-contact-bleu {
+		width:76px;
+	}
+	
+	.contact-menu-mobile .telephones {
+		float:none;
+		display:inline-block;
+	}
+	
+	.contact-menu-mobile .bouton-contact-menu.mail {
+		margin-right:10px;
+	}
+	
+	/* OMBRES */
+	.responsive-menu  .menu-item {
+		-moz-box-shadow: 0px 2px 15px 0px #656565;
+		-webkit-box-shadow: 0px 2px 15px 0px #656565;
+		-o-box-shadow: 0px 2px 15px 0px #656565;
+		box-shadow: 0px 2px 15px 0px #656565;
+	}
+	
+
+
+	
+
+
+
+
+
+
+
+
+
+
+	
+
+
+/* # Responsive Navigation / BURGER MENU
+---------------------------------------------------------------------------------------------------- */
+ 
+	/* div > wrap > .responsive-menu-wrap */
+	.responsive-menu-wrap {
+		position: absolute;
+		right: 0;
+		top: 0;
+		z-index: 997;
+		height: 78px;
+		width: 100%;
+	}
+	
+	/* ul > wrap > .responsive-menu-icon */
+	.responsive-menu-icon {
+		position: absolute;
+		top: 0;
+		right:40px;
+		cursor: pointer;
+		height: 48px;
+		margin: 6px 20px;
+	}
+
+	/* li > burger menu > .responsive-menu-icon-wrapper / 
+	   li > search > .responsive-menu-search*/
+	.responsive-menu-icon-wrapper,
+	.responsive-menu-search {
+		display: block;
+		width: 35px; /* taille burger menu  */
+		height: 35px;
+		position: absolute;
+		top: 0;
+	}
+
+
+	.responsive-menu-icon-wrapper {
+		left: 0;
+		margin: 12.5px 0;
+	  -webkit-transform: rotate(0deg);
+	  -moz-transform: rotate(0deg);
+	  -o-transform: rotate(0deg);
+	  transform: rotate(0deg);
+	  -webkit-transition: .5s ease-in-out;
+	  -moz-transition: .5s ease-in-out;
+	  -o-transition: .5s ease-in-out;
+	  transition: .5s ease-in-out;
+	  cursor: pointer;
+	  z-index: 996;
+	}
+
+	
+
+/* responsive-menu-icon-wrapper CLOSED */
+	/* burger menu > li > span */
+
+	.responsive-menu-icon-wrapper span {
+	  display: block;
+	  position: absolute;
+	  height: 2px;
+	  width: 100%;
+	  background: #000;
+	  opacity: 1;
+	  left: 0;
+	  -webkit-transform: rotate(0deg);
+	  -moz-transform: rotate(0deg);
+	  -o-transform: rotate(0deg);
+	  transform: rotate(0deg);
+	  -webkit-transition: .25s ease-in-out;
+	  -moz-transition: .25s ease-in-out;
+	  -o-transition: .25s ease-in-out;
+	  transition: .25s ease-in-out;
+	}
+
+	/* li / burger menu > span > haut */
+	.responsive-menu-icon-wrapper span:nth-child(1) {
+	  top: 0px;
+	  -webkit-transform-origin: left center;
+	  -moz-transform-origin: left center;
+	  -o-transform-origin: left center;
+	  transform-origin: left center;
+	}
+
+	/* li / burger menu > span > milieu */
+	.responsive-menu-icon-wrapper span:nth-child(2) {
+	  top: 8px;
+	  -webkit-transform-origin: left center;
+	  -moz-transform-origin: left center;
+	  -o-transform-origin: left center;
+	  transform-origin: left center;
+	}
+
+	/* li / burger menu > span > bas */
+	.responsive-menu-icon-wrapper span:nth-child(3) {
+	  top: 16px;
+	  -webkit-transform-origin: left center;
+	  -moz-transform-origin: left center;
+	  -o-transform-origin: left center;
+	  transform-origin: left center;
+	}
+
+
+/* responsive-menu-icon-wrapper OPEN */
+
+	.responsive-menu-icon-wrapper.menu-open span:nth-child(1) {
+	  -webkit-transform: rotate(40deg);
+	  -moz-transform: rotate(40deg);
+	  -o-transform: rotate(40deg);
+	  transform: rotate(40deg);
+	  top: -4px;
+	  left: 2px;
+	}
+
+	.responsive-menu-icon-wrapper.menu-open span:nth-child(2) {
+	  width: 0%;
+	  opacity: 0;
+	}
+
+	.responsive-menu-icon-wrapper.menu-open span:nth-child(3) {
+	  -webkit-transform: rotate(-40deg);
+	  -moz-transform: rotate(-40deg);
+	  -o-transform: rotate(-40deg);
+	  transform: rotate(-40deg);
+	  top: 19px;
+	  left: 2px;
+	}
+
+
+
+/* # Layout
+---------------------------------------------------------------------------------------------------- */
+
+/* accueil et général */
+
+.title-area {
+    z-index: 999;
+}
+
+.scrolled-nav .widget-zone-slider {
+    top: 56px;
+}
+
+.scrolled-nav .contact { /* bouton contact */
+    float: none; 
+    margin-right: 0px; 
+}
+
+.scrolled-nav .site-inner { /* espace header - contain */
+    margin: 0px auto 20px auto;
+}
+
+.body-menu-open .wp-block-image.logo-artisan, 
+.body-menu-open .wp-block-image.picto-competences {
+	display:none;
+}
+
+
+
+
+.home .entry-content h2 { /* padding texte */
+    padding: 25px 25px 0 25px;
+}
+
+.entry-content h2, .entry-content h3, .entry-content .h2-first { /* padding texte */
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+
+.entry-content p { /* padding texte */
+    padding-left: 0px;
+    padding-right: 0px;
+    text-align:center;
+}
+
+.wp-block-columns { /* pictos */
+    display: block !important;
+}
+
+.bando {
+    padding: 30px 25px;
+}
+
+.apres-bando {
+    margin-top: 650px;
+    margin-bottom: 70px;
+}
+
+.wp-block-image.marques-logo {
+    display: block;
+}
+
+.wp-block-image.marques-logo img {
+    height: 60px;
+}
+
+.wpcr3_reviews_holder { /* avis */
+    width: 100%;
+}
+
+.hSlider-slides {
+    display: block;
+}
+
+.hSlider-arrow--left { /* fleches*/
+    left: 80px;
+}
+.hSlider-arrow--right {
+    right: 80px;
+}
+
+.hSlider-arrow {
+    /*top: 105%;*/
+    display:none;
+}
+
+.hSlider-container { /* container*/
+    width: 20%;
+    overflow: visible;
+}
+
+div.wpcr3_review {
+    width: 100%;
+}
+
+div.wpcr3_review {
+    height: auto;
+}
+
+.hSlider-slide {
+    margin-bottom: 20px;
+}
+
+.wpcr3_respond_3 {
+    /*top: 830px;*/
+    top: 0vw;
+    position: static;
+    margin-bottom: 70px;
+}
+
+.site-footer p { /* footer */
+    text-align: center;
+    float: none;
+}
+
+.widget-zone-logo-footer {
+    float: none;
+    margin: 20px auto 0 auto;
+}
+
+
+/* pages */
+.neyret-image-une,
+.scrolled-nav .neyret-image-une {
+    top: 56px;
+    height: 300px;
+    position: initial;
+}
+
+
+
+.entry-content {
+    text-align: center;
+}
+
+.image-interne {
+	padding:0;
+}
+
+/* galery */
+
+header, footer, .page-id-972 header {
+    -moz-box-shadow: none;
+    -webkit-box-shadow: none; 
+    -o-box-shadow: none;
+    box-shadow: none; 
+}
+
+#media_image-3 {
+	display:none;
+}
+
+.page-id-972 .site-inner {
+    margin-top: 56px;
+}
+
+.wp-block-gallery {
+    display: block !important;
+    padding: 20px 0 !important;
+}
+
+.wp-block-gallery .blocks-gallery-image, .wp-block-gallery .blocks-gallery-item {
+    width: 100% !important;
+    position: static !important;
+}
+.wp-block-gallery.columns-3 .blocks-gallery-image, .wp-block-gallery.columns-3 .blocks-gallery-item {
+    height: 80vw !important;
+}
+
+
+
+
+
+
+
+
+}/* fin responsive menu max 860 px de largeur */
+
+
+
+@media only screen and (max-width: 900px) and (min-width: 414px) {
+	
+	
+/* # TABLET
+---------------------------------------------------------------------------------------------------- */
+
+/* home avis */
+.hSlider-slide {
+    display: block;
+}
+
+.per-slide-2 .hSlider-slide>*,
+.per-slide-3 .hSlider-slide>* {
+    width: 100% !important;
+} 
+
+.hSlider-slides.per-slide-3,
+.hSlider-slides.per-slide-2,
+.hSlider-slides.per-slide-1 {
+    width: 100% !important;
+}
+
+.hSlider-container {
+    width: 100%;
+}
+
+.wpcr3_review {
+    margin-bottom: 20px;
+}
+
+.hSlider-arrow {
+    top: 700px;
+}
+.wpcr3_respond_3 {
+    top: 0vw;
+    position: static;
+    margin-bottom: 70px;
+}
+
+.site-footer {
+    margin-top: 0px;
+}
+
+
+}
+
+
+@media only screen and (max-width: 522px) and (min-width: 414px) {
+	.apres-bando {
+    margin-top: 600px;
+}
+}
+
+@media only screen and (max-width: 900px) and (min-width: 522px) {
+	.apres-bando {
+    margin-top: 520px;
+}
+}
+

@@ -1,0 +1,167 @@
+
+
+
+/* ////////////////////////////////
+///////////////// Objet & Gallery & genesis
+//////////////////////////////////*/
+
+			/* ## Objects
+			--------------------------------------------- */
+
+			embed,
+			iframe,
+			img,
+			object,
+			video,
+			.wp-caption {
+				max-width: 100%;
+			}
+
+			img {
+				height: auto;
+			}
+
+			figure {
+				margin: 0;
+			}
+
+			.featured-content img,
+			.gallery img {
+				width: auto;
+			}
+
+
+			/* ## Gallery
+			--------------------------------------------- */
+
+			.gallery {
+				overflow: hidden;
+			}
+
+			.gallery-item {
+				float: left;
+				margin: 0 0 30px;
+				text-align: center;
+			}
+
+			.gallery-columns-1 .gallery-item {
+				width: 100%;
+			}
+
+			.gallery-columns-2 .gallery-item {
+				width: 50%;
+			}
+
+			.gallery-columns-3 .gallery-item {
+				width: 33%;
+			}
+
+			.gallery-columns-4 .gallery-item {
+				width: 25%;
+			}
+
+			.gallery-columns-5 .gallery-item {
+				width: 20%;
+			}
+
+			.gallery-columns-6 .gallery-item {
+				width: 16.6666%;
+			}
+
+			.gallery-columns-7 .gallery-item {
+				width: 14.2857%;
+			}
+
+			.gallery-columns-8 .gallery-item {
+				width: 12.5%;
+			}
+
+			.gallery-columns-9 .gallery-item {
+				width: 11.1111%;
+			}
+
+			.gallery-columns-2 .gallery-item:nth-child(2n+1),
+			.gallery-columns-3 .gallery-item:nth-child(3n+1),
+			.gallery-columns-4 .gallery-item:nth-child(4n+1),
+			.gallery-columns-5 .gallery-item:nth-child(5n+1),
+			.gallery-columns-6 .gallery-item:nth-child(6n+1),
+			.gallery-columns-7 .gallery-item:nth-child(7n+1),
+			.gallery-columns-8 .gallery-item:nth-child(8n+1),
+			.gallery-columns-9 .gallery-item:nth-child(9n+1) {
+				clear: left;
+			}
+
+			.gallery img {
+				height: auto;
+			}
+
+			.gallery img:focus,
+			.gallery img:hover {
+				border: 1px solid #999;
+			}
+
+
+			/* ## Genesis
+			--------------------------------------------- */
+
+			.breadcrumb {
+				background-color: #fff;
+				font-size: 16px;
+				font-size: 1.6rem;
+				margin-bottom: 1px;
+				padding: 12px 30px;
+			}
+
+			.after-entry,
+			.archive-description,
+			.author-box {
+				margin-bottom: 40px;
+			}
+
+			.archive-description p:last-child,
+			.author-box p:last-child {
+				margin-bottom: 0;
+			}
+
+
+/* ////////////////////////////////
+///////////////// Embed VIDEO
+//////////////////////////////////*/
+
+	.wp-video, 
+	video.wp-video-shortcode, 
+	.mejs-container, 
+	.mejs-overlay.load {
+    width: 100% !important;
+    height: 100% !important;
+	}
+	.mejs-container {
+	    padding-top: 56.25%;
+	}
+	.wp-video, 
+	video.wp-video-shortcode {
+	    max-width: 100% !important;
+	}
+	video.wp-video-shortcode {
+	    position: relative;
+	}
+	.mejs-mediaelement {
+	    position: absolute;
+	    top: 0;
+	    right: 0;
+	    bottom: 0;
+	    left: 0;
+	}
+	.mejs-controls {
+	    /* display: none !important; */
+	}
+	.mejs-overlay-play {
+	    top: 0;
+	    right: 0;
+	    bottom: 0;
+	    left: 0;
+	    width: auto !important;
+	    height: auto !important;
+	}
+	
+	

@@ -1,0 +1,59 @@
+
+
+/*
+	Theme Name: Neyret Sample
+	Description: This is a custom sample theme created for the Genesis Framework.
+	Author: Neyret
+	Author URI: http://www.emmanuelleneyret.com/
+	Version: 1.0
+
+	Template: genesis
+	Template Version: 2.3.0
+*/
+
+
+
+
+
+
+
+
+
+/* ////////////////////////////////
+///////////////// Imports CSS (en 1er)
+//////////////////////////////////*/
+
+
+	@import url('html5-reset.css');
+	@import url('font-family.css');
+	@import url('typo.css');
+	@import url('color.css');
+	@import url('print-style.css');
+	@import url('screen-reader.css');
+	@import url('header-et-menu.css');
+	@import url('object-gallery-genesis.css');
+	@import url('comments-forms.css');
+	@import url('columns.css');
+	
+	@import url('h-slider.css');
+	@import url('lightbox.css');
+	@import url('global-css.css');
+	
+	@import url('mediasqueries.css');
+
+/* ////////////////////////////////
+///////////////// admin bar
+//////////////////////////////////*/
+
+#wpadminbar {
+	display:none;
+}
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,66 @@
+
+/* Luballin
+--------------------------------------------- */
+
+@font-face {
+  font-family: 'LubalinGraphITCbyBT-Demi';
+  src: url('../fonts/LubalinGraphITCbyBT-Demi.eot');
+  src: url('../fonts/LubalinGraphITCbyBT-Demi.eot#iefix') format('embedded-opentype'),  
+	   url('../fonts/LubalinGraphITCbyBT-Demi.woff') format('woff'), 
+	   url('../fonts/LubalinGraphITCbyBT-Demi.ttf')  format('truetype'), 
+	   url('../images/LubalinGraphITCbyBT-Demi.svg#LubalinGraphITCbyBT-Demi') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+ 
+ 
+  
+/* Folio
+--------------------------------------------- */
+
+@font-face {
+  font-family: 'FolioBT-Book';
+    src: url('../fonts/FolioBT-Book.eot');
+    src: url('../index_1.html#iefix.eot') format('embedded-opentype'),
+         url('../fonts/FolioBT-Book.woff') format('woff'),
+         url('../fonts/FolioBT-Book.ttf') format('truetype'),
+         url('../images/FolioBT-Book.svg#FolioBT-Book') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+@font-face {
+  font-family: 'FolioStd-Bold';
+    src: url('../fonts/FolioStd-Bold.eot');
+    src: url('../index_1.html#iefix.eot') format('embedded-opentype'),
+         url('../fonts/FolioStd-Bold.woff') format('woff'),
+         url('../fonts/FolioStd-Bold.ttf') format('truetype'),
+         url('../images/FolioStd-Bold.svg#FolioStd-Bold') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+@font-face {
+  font-family: 'FolioStd-Light';
+    src: url('../fonts/FolioStd-Light.eot');
+    src: url('../index_1.html#iefix.eot') format('embedded-opentype'),
+         url('../fonts/FolioStd-Light.woff') format('woff'),
+         url('../fonts/FolioStd-Light.ttf') format('truetype'),
+         url('../images/FolioStd-Light.svg#FolioStd-Light') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+@font-face {
+  font-family: 'FolioStd-Medium';
+    src: url('../fonts/FolioStd-Medium.eot');
+    src: url('../index_1.html#iefix.eot') format('embedded-opentype'),
+         url('../fonts/FolioStd-Medium.woff') format('woff'),
+         url('../fonts/FolioStd-Medium.ttf') format('truetype'),
+         url('../images/FolioStd-Medium.svg#FolioStd-Medium') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}

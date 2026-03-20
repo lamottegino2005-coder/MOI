@@ -1,0 +1,60 @@
+
+
+/* # Légende et fond
+	--------------------------------------------- */
+div.fancybox-caption,
+div.fancybox-caption p.caption-title {
+    background-color: transparent !important;
+    color:black !important;
+    background: transparent !important;
+}
+
+
+.fancybox-caption::before {
+    background-image: none !important;
+}
+
+div.fancybox-caption p.caption-title {
+    padding: 0 0 40px 0;
+}
+
+
+
+
+/* # boutons
+	--------------------------------------------- */
+.fancybox-button[disabled], 
+.fancybox-button[disabled]:hover,
+.fancybox-button, 
+.fancybox-button:visited, 
+.fancybox-button:link {
+    color: black !important;
+}
+
+.fancybox-button--arrow_left,
+.fancybox-button--arrow_right {
+    background-color: transparent !important;
+    width: 34px !important;
+    height: 67px !important;
+    background-size: contain !important;
+    padding:0 !important;
+    margin: 50px !important;
+}
+
+.fancybox-button--arrow_left svg,
+.fancybox-button--arrow_right svg {
+	display:none !important;
+}
+
+.fancybox-button--arrow_left {
+	background-image: url(../images/slider-prev.png) !important;
+}
+.fancybox-button--arrow_right {
+	background-image: url(../images/slider-next.png) !important;
+}
+
+
+
+
+
+

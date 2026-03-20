@@ -1,0 +1,297 @@
+
+	
+	
+/* ////////////////////////////////
+///////////////// TYPO
+    1 - Fix
+	2 - Headings
+	3 - Titles
+	4 - Navigation
+	5 - Content
+	6 - Sidebar
+	7 - Footer
+	8 - Widget
+//////////////////////////////////*/
+
+
+
+
+
+
+
+			/* 1 * TYPO Fix
+			--------------------------------------------- */
+
+			html {font-size: 62.5%; /* 10px browser default */}
+
+			/* Chrome fix */
+			body > div {font-size: 12px; font-size: 1.2rem;}
+
+			body {
+				background-color: white;
+				color: #000;
+				font-family: 'FolioBT-Book', 'Helvetica', 'Arial', sans-serif;
+				font-size: 12px;
+				font-size: 1.2rem;
+				-webkit-font-smoothing: antialiased;
+				-moz-osx-font-smoothing: grayscale;
+				font-weight: 400;
+				line-height: 1.8;
+				margin: 0;
+
+			}
+
+			a,
+			button,
+			input:focus,
+			input[type="button"],
+			input[type="reset"],
+			input[type="submit"],
+			textarea:focus,
+			.button,
+			.gallery img {
+				-webkit-transition: all 0.1s ease-in-out;
+				-moz-transition:    all 0.1s ease-in-out;
+				-ms-transition:     all 0.1s ease-in-out;
+				-o-transition:      all 0.1s ease-in-out;
+				transition:         all 0.1s ease-in-out;
+			}
+
+			a {color: #c3251d; text-decoration: underline;}
+
+			a:focus, a:hover { color: #333; text-decoration: none; }
+
+			p { margin: 0 0 28px; padding: 0; }
+
+			ol, ul { margin: 0; padding: 0; }
+
+			li { list-style-type: none; }
+
+			hr { border: 0; border-collapse: collapse; border-top: 1px solid #eee; clear: both; margin: 1em 0; }
+
+			b, strong { font-family: 'FolioStd-Bold', 'Helvetica', 'Arial', sans-serif; }
+
+			blockquote, cite, em, i { font-style: italic; }
+
+			mark { background: #ddd; color: #000; }
+
+			blockquote { margin: 0px; }
+
+			
+
+
+
+
+
+ 
+	/* 2 * TYPO Headings
+	--------------------------------------------- */
+
+	h1,
+	h1 a,
+	h2,
+	.sticky-y a {
+		font-family: 'LubalinGraphITCbyBT-Demi', 'Georgia', serif;
+		font-size:33px;
+		font-size:3.3rem;
+		line-height: 38px;
+		line-height: 3.8rem;
+	}
+	
+	h1 a {
+		text-decoration:none;
+	}
+	
+	h3,
+	h4,
+	h5,
+	h6,
+	blockquote,
+	blockquote p {
+		font-family: 'FolioBT-Book', 'Helvetica', 'Arial', sans-serif;
+		margin: 0 0 15px;
+	}
+
+	.menu-open .menu-item a  {
+		font-size: 21px;
+		font-size: 2.1rem;
+		line-height: 56px;
+		line-height: 5.6rem;
+		font-weight: normal !important;
+		letter-spacing:1px;
+	}
+	
+	h4 {
+		font-size: 12px ;
+		font-size: 1.2rem ;
+		line-height:13px;
+		line-height:1.3rem;
+		letter-spacing:1px;
+	}
+
+
+	h3, h6 {
+		font-size: 20px;
+		font-size: 2.0rem;
+		font-weight:normal;
+	}
+	
+	h5 {
+		font-family: 'FolioStd-Light', 'Helvetica', 'Arial', sans-serif;
+		font-size: 33px;
+		font-size: 3.3rem;
+		font-weight:400;
+	}
+
+	
+	body, p, 
+	label.comment-field,
+	.page-id-966 h3,
+	.page-id-970 h3,
+	.wp-block-gallery .blocks-gallery-item figcaption {
+		font-family: 'FolioBT-Book', 'Helvetica', 'Arial', sans-serif;
+		font-size: 17px !important;
+		font-size: 1.7rem !important;
+		line-height: 21px ;
+		line-height: 2.1rem ;
+	}
+	
+	.page-id-966 h3,
+	.page-id-970 h3 {
+		text-transform:uppercase;
+		letter-spacing:1px;
+	}
+	
+	
+
+
+
+	/* 3 * TYPO Titles
+	--------------------------------------------- */
+	
+	.menu,
+	.menu-open .menu-item a {
+		font-family: 'FolioBT-Book', 'Helvetica', 'Arial', sans-serif; 
+	}
+	
+	.site-description,
+	.menu a:hover,
+	.widget-title,
+	a  {
+		font-family: 'FolioBT-Book', 'Helvetica', 'Arial', sans-serif;
+	}
+
+	.widget-title {
+		font-size: 21px;
+		font-size: 2.1rem;
+		line-height: 1.8;
+		letter-spacing:1px;
+	}
+
+
+
+	/* 4 * TYPO Navigation
+	--------------------------------------------- */
+	a {text-decoration: none;}
+	
+	
+	/* TOP BAR */
+	.bouton-contact-menu, /* éléments en ligne */
+	.menu-open  .sub-menu .menu-item a { /* sous-menu iphone */
+		font-size: 13px;
+		font-size: 1.3rem;
+		line-height:15px;
+		line-height:1.5rem;
+		text-transform:uppercase;
+	}
+	
+	.bouton-contact-menu .mail {
+		letter-spacing:1px;
+	}
+	
+	.bouton-contact-menu.mobile a,
+	.bouton-contact-menu.phone a {
+		font-family: 'FolioStd-Bold', 'Helvetica', 'Arial', sans-serif; 
+		font-size: 15px;
+		font-size: 1.5rem;
+	}
+	
+	/* MENU */
+	ul.genesis-nav-menu  {
+		font-size: 16px;
+		font-size: 1.6rem;
+		text-transform:uppercase;
+		letter-spacing:1px;
+	}
+	
+	.menu-primary li .sub-menu {
+		font-size: 12px !important;
+		font-size: 1.2rem !important;
+		line-height:13px;
+		line-height:1.3rem;
+	}
+	
+	.widget-zone-contact h3  {
+		font-family: 'FolioStd-Bold', 'Helvetica', 'Arial', sans-serif; 
+		font-size: 18px;
+		font-size: 1.8rem;
+	}
+
+	
+	
+	/* 5 * TYPO Content
+	--------------------------------------------- */
+	.gallery-caption,
+	.wp-caption-text {
+		font-size: 12px;
+		font-size: 1.2rem;
+	}
+
+	/* 6 * TYPO Sidebar
+	--------------------------------------------- */
+
+	/* 7 * TYPO Footer
+	--------------------------------------------- */
+	
+	.site-footer p,
+	div.wpcr3_review blockquote.wpcr3_content {
+		font-size: 11px !important;
+		font-size: 1.1rem !important;
+		line-height:14px !important;
+		line-height:1.4rem !important;
+	}
+
+	/* 8 * TYPO Widget
+	--------------------------------------------- */
+
+	#text-2 p {
+		font-size: 20px !important;
+		font-size: 2.0rem !important;
+		line-height: 24px !important;
+		line-height: 2.4rem !important;
+	}
+	
+	.scrolled-nav #text-2 p {
+	    font-size: 15px !important;
+	    font-size: 1.5rem !important;
+	    line-height: 18px !important;
+	    line-height: 1.8rem !important;
+	}
+	
+	.wpcr3_review_datePublished,
+	.wpcr3_review_author,
+	.wpcr3_review_custom_value,
+	.wpcr3_caps {
+		font-size: 11px !important;
+		font-size: 1.1rem !important;
+		text-transform:uppercase;
+	}
+
+	div.wpcr3_review blockquote.wpcr3_content p {
+		font-size: 14px !important;
+	    font-size: 1.4rem !important;
+	    line-height: 17px !important;
+	    line-height: 1.7rem !important;
+	}
+
+

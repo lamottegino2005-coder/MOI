@@ -1,0 +1,111 @@
+/* ////////////////////////////////
+///////////////// COLOR
+gris #e6e6e6
+bleu #008ad1
+gris texte #b3b3b3
+//////////////////////////////////*/
+
+
+/* Home
+--------------------------------------------- */
+
+
+	
+
+
+/* Global
+--------------------------------------------- */
+
+	/* BLEU */
+	.site-title a:hover,
+	.genesis-nav-menu a:hover,
+	.genesis-nav-menu .sub-menu .current-menu-item > a:hover,
+	.entry-title a:hover,
+	a:hover
+	a.active,
+	.genesis-nav-menu a:focus,
+	.genesis-nav-menu .current-menu-item > a,
+	.genesis-nav-menu .sub-menu .current-menu-item > a:focus,
+	.menu-open .menu-item a,
+	.page-id-966 h2,
+	.page-id-968 h2,
+	.page-id-970 h2,
+	.widget-zone-contact h3 {
+		color: #008ad1;
+	}
+	
+	.nav-primary.menu-open, /* MENU MOBILE */
+	.widget-zone-top.contact-menu-mobile,
+	.bando,
+	.wp-block-gallery figure:hover {
+		background-color: #008ad1;
+	}
+	
+	/* GRIS */
+	.widget-zone-top, /* TOP BAR */
+	.widget-zone-contact, /* Home contact mobile */
+	.site-footer { /* footer*/
+		background-color:#e6e6e6;
+	}
+	
+	/* NOIR */
+	.genesis-nav-menu a, /* lien du menu */
+	.bouton-contact-menu.mail a { /* bouton mail */
+		color:black;
+	}
+	
+	/* BLANC */
+	header,
+	.menu-primary li .sub-menu,
+	.menu-open .menu-item,
+	.menu-open .menu-item a	{ /* sous-menu ul */
+	  background-color:white;
+	}
+	
+	.contact-menu-mobile h3,
+	.bando {
+		color:white;
+	}
+	
+	
+	
+/* ////////////////////////////////
+///////////////// Ombres
+//////////////////////////////////*/
+
+	.widget-zone-top, /* top bar */
+	.flexslider,
+	.widget-zone-contact,
+	.bando,
+	.neyret-image-une,
+	.fancybox-content {
+		-moz-box-shadow: 0px 2px 12px 0px #c0c0c0;
+		-webkit-box-shadow: 0px 2px 12px 0px #c0c0c0;
+		-o-box-shadow: 0px 2px 12px 0px #c0c0c0;
+		box-shadow: 0px 2px 12px 0px #c0c0c0;
+	}
+	
+	header,
+	footer {
+		-moz-box-shadow: inset 0px -2px 12px 0px #c0c0c0;
+		-webkit-box-shadow: inset 0px -2px 12px 0px #c0c0c0;
+		-o-box-shadow: inset 0px -2px 12px 0px #c0c0c0;
+		box-shadow: inset 0px -2px 12px 0px #c0c0c0;
+	}
+	
+	.scrolled-nav .widget-zone-top,
+	.widget-zone-top.contact-menu-mobile { /* top bar après scroll */
+		-moz-box-shadow: initial;
+		-webkit-box-shadow: initial;
+		-o-box-shadow: initial;
+		box-shadow: initial;
+		background-color:initial;
+	}
+	
+	.page-id-972 header {
+		-moz-box-shadow: inset 0px 2px 12px 0px #c0c0c0;
+		-webkit-box-shadow: inset 0px 2px 12px 0px #c0c0c0;
+		-o-box-shadow: inset 0px 2px 12px 0px #c0c0c0;
+		box-shadow: inset 0px 2px 12px 0px #c0c0c0;
+	}
+

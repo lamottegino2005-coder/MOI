@@ -1,0 +1,333 @@
+
+
+
+
+/* ////////////////////////////////
+///////////////// Par défaut / accessible / skip links 
+//////////////////////////////////*/
+
+/* ## Accessible Menu
+--------------------------------------------- */
+
+	.menu .menu-item:focus {
+		position: static;
+	}
+
+	.menu .menu-item > a:focus + ul.sub-menu,
+	.menu .menu-item.sfHover > ul.sub-menu {
+		opacity: 1;
+	}
+
+	.menu-toggle,
+	.sub-menu-toggle {
+		display: none;
+		visibility: hidden;
+	}
+
+/* # Skip Links
+-------------------------------------------- */
+
+	.genesis-skip-link {
+		margin: 0;
+	}
+
+	.genesis-skip-link li {
+		height: 0;
+		list-style: none;
+		width: 0;
+	}
+
+	/* Display outline on focus */
+	:focus {
+		color: #000;
+		outline: #ccc solid 1px;
+	}
+
+
+
+/* ////////////////////////////////
+///////////////// Header  
+//////////////////////////////////*/
+
+/* # Global Layout
+--------------------------------------------- */
+	
+	.site-header {
+		width: 100vw;
+	}
+	
+	.site-header>.wrap{
+		z-index:100;
+		max-width:1200px;
+		margin: 0 auto 20px auto;
+		width:100%;
+		height:200px;
+	}
+	
+		
+
+/* zone en haut à droite - Garantie décennale
+--------------------------------------------- */
+	.widget-zone-header {
+		position: relative;
+	}
+	
+	.widget-zone-header section {
+		position:absolute;
+	}
+	
+	.widget-zone-header .widget_media_image {
+		top: -200px;
+    	right: 250px;
+	}
+	
+	.widget-zone-header .widget_text {
+		top: -130px;
+    	right: 70px;
+	}
+	
+	.widget-zone-header img {
+		width:130px;
+	}
+
+
+
+/* Title Area / LOGOTYPE
+--------------------------------------------- */
+	
+	/* logo position - div */
+	.title-area { 
+	    position: absolute;
+		margin-top: 72px;
+	}
+	
+	/* cacher le texte - titre du site */
+	.site-title { /* h1 */
+		text-indent: -9999px; 
+	}
+	
+	/* LOGOTYPE background taille et position */
+	/* cibler le logo malgré d'autres css */
+	.header-image .site-title > a { 
+		background-position: center left !important;
+		background-size: contain !important;
+		display: block;
+		height: 93px; 		/* LOGOTYPE hauteur */
+		width:238px;	/* LOGOTYPE largeur */
+	}
+	
+
+/* Top bar / vue avant scroll / .widget-zone-top
+--------------------------------------------- */
+	
+	/* éléments cachés - titre et pictos */
+	.widget-zone-top h3, /* mot contacter */
+	.bouton-contact-blanc, /* bouton */
+	.bouton-contact-bleu,
+	.widget-zone-contact { /* bouton home iphone */
+		display:none;
+	}
+	
+	/* position et dimension */
+	.widget-zone-top { 
+		position:fixed;
+		top:0px;
+		left:0px;
+		width: 100vw;
+		height:38px;
+		line-height:38px;
+	}
+	
+	/* wrap centré */
+	.widget-zone-top section { 
+		max-width:1200px;
+		margin: 0 auto;
+	}
+	
+	
+	/* éléments en ligne */
+	.bouton-contact-menu { 
+		display:inline-block;
+	} 
+	
+	/* float */
+	.telephones {
+	    float: right;
+	}
+	
+	/* marge spécifique */
+	.bouton-contact-menu.mobile {
+		margin-right:20px;
+	}
+	
+	
+
+ 
+	
+/* Header et top bar vue après scroll
+--------------------------------------------- */
+	
+	/* éléments cachés - affichés */
+	.scrolled-nav .bouton-contact-menu span { /* mot contacter */
+		display:none;
+	}
+	
+	.scrolled-nav .bouton-contact-blanc { /* bouton top bar */
+		display: block;
+	}
+	
+	/* sticky header + hauteur */
+	.site-header.scrolled-nav  { /* header */
+		position: fixed;
+		top:0;
+		height:120px;
+		z-index: 10;
+	}
+	
+	/* taille logo */
+	.header-image .scrolled-nav .title-area,
+	.header-image .scrolled-nav .site-title {
+		margin:12px 0 0 0 !important;
+	}
+	.header-image .scrolled-nav .site-title > a { /* body header h1 a */
+		width:158px !important;
+		height: 87px;
+	}	
+
+	/* position menu margin */	
+	.scrolled-nav .nav-primary {
+	    margin-top: 80px;
+	}
+
+	/* PICTOS CONTACT */
+	.scrolled-nav .widget-zone-top { /* position */
+	    position: absolute;
+	    top: 20px;
+	}
+	
+	.scrolled-nav .contact { /* aligné à droite */
+	    float: right;
+	    margin-right: 190px;
+	}
+	
+	.scrolled-nav .telephones { /* inline */
+	    display: inline-block;
+	}
+	
+	.scrolled-nav .bouton-contact-menu.mail { /* espace entre pictos*/
+	    margin-right: 7px;
+	}
+	
+	.scrolled-nav .bouton-contact-menu.mobile { /* espace entre pictos*/
+	    margin-right: 5px;
+	}
+	
+	.bouton-contact-menu img { /* picto contact taille */
+		width:34px;
+	}
+	
+	/* PICTOS garanties décennale */
+	.scrolled-nav .widget-zone-header .widget_media_image {
+	    top: -105px;
+    	right: 140px;
+	}
+	
+	.scrolled-nav .widget-zone-header img {
+	    width: 45px;
+	}
+	
+	.scrolled-nav .widget-zone-header .widget_text {
+	    top: -100px;
+	    right: 0px;
+	}
+
+/* ////////////////////////////////
+///////////////// Menu  
+//////////////////////////////////*/
+
+/* # Position et visibilité
+--------------------------------------------- */
+	
+	/* éléements cachés - sous-menu */
+	.submenu, 
+	.genesis-nav-menu .submenu,
+	.genesis-nav-menu .submenu li {
+		display:none !important;
+	}
+	
+	/* menu principal conteneur ul */
+	.nav-primary { 
+		z-index:150;
+		width: 470px;
+		margin-left: auto;
+		margin-right:auto;
+		margin-top:170px;
+	    padding-bottom: 18px;
+	}
+	
+	/* menu principal item li */
+	.menu-primary li {
+	    position: relative;
+	}
+	
+	/* sous-menu conteneur ul */
+	.menu-primary li .sub-menu {
+		z-index:100;
+		visibility: hidden;
+		opacity: 0;
+		display: none;
+		position: absolute;
+		left:-10px;
+	}
+	
+	/* menu principal li hover curseur */
+	.menu-primary li:hover {
+	  cursor: pointer;
+	}
+	
+	/* HOVER visible */
+	.menu-primary li:hover > ul,
+	.menu-primary li .sub-menu:hover {
+	  visibility: visible;
+	  opacity: 1;
+	  display: block;
+	}
+	
+	
+/* # ITEM layout
+--------------------------------------------- */
+
+	/* menu principal item li direct */
+	.menu-primary>li {
+	 display: inline-block; /* en ligne */
+	 transition-duration: 0.5s;
+	 margin-right: 30px; /* espace entre les item */
+	}
+	.menu-primary>li:last-child { /* sauf le dernier */
+		margin-right: 0px;
+	}
+
+	/* sous-menu ul */
+	.menu-primary li .sub-menu {
+	  transition: all 0.5s ease;
+	  padding:10px 5px 5px 5px; /* marge interne */
+	  width:140px; /* largeur */
+	}
+	
+	/* sous-menu item li */
+	.menu-primary li .sub-menu li {
+	  padding:5px; /* marge interne */
+	  clear: both;
+	}
+
+	/* réglages liens a */
+	.genesis-nav-menu a {
+		padding: 0;
+		text-decoration: none;
+	}
+	
+	
+	
+
+
+
